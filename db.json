@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@loyaltyrewards.com",
+      "firstName": "Admin",
+      "lastName": "User",
+      "password": "adminpass123",
+      "role": "admin",
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "I8pvH9lAVNE",
+      "email": "gabriel.matei@test.test",
+      "firstName": "Gabriel",
+      "lastName": "Matei",
+      "password": "gm123!",
+      "role": "user"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
